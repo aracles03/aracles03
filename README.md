@@ -34,9 +34,9 @@ I enjoy building software, experimenting with AI integrations, and turning ideas
 
 ### ⌘ / profile.config
 
-| Key | value |
+| Key | Value |
 |---|---|
-| `role` | Student |
+| `Role` | Student |
 | `based_at` | Indonesia |
 | `build_mode` | Learn by building |
 | `current_goal` | Make useful things |
