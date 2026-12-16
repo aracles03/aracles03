@@ -37,7 +37,7 @@ I enjoy building software, experimenting with AI integrations, and turning ideas
 | Key | Value |
 |---|---|
 | `Role` | Student |
-| `based_at` | Indonesia |
+| `Based_at` | Indonesia |
 | `build_mode` | Learn by building |
 | `current_goal` | Make useful things |
 
