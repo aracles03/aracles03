@@ -27,8 +27,6 @@
 | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![Problem Solving](https://img.shields.io/badge/Problem_Solving-F59E0B?style=flat-square) |
 | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | ![Learning](https://img.shields.io/badge/Continuous_Learning-22C55E?style=flat-square) |
 
----
-
 ## 📊 GITHUB STATISTICS
 
 <p align="center">
