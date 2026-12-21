@@ -20,7 +20,6 @@
 
 ### ⌘ WHO AM I
 Hey! I'm **Aryah Julio Miracle Kaensige**.
-
 An Informatics student at **President University, Indonesia**. Passionate about Artificial Intelligence, software development, and technology-driven innovation. I enjoy exploring new technologies, experimenting with ideas, and developing solutions that make a real-world impact.
 
 **Stay curious. Keep learning. Build things that matter.**
