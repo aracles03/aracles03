@@ -7,8 +7,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=1000&color=00EBDD&center=true&vCenter=true&repeat=true&width=600&height=40&lines=Hi%2C+I+am+Aryah+not+Arya"/>
 
 <a href="https://github.com/aracles03"><img src="https://img.shields.io/badge/GITHUB-ARACLES03-00DCEB?style=for-the-badge&logo=github&logoColor=white&labelColor=071426"/></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=071426"/></a>
-<a href="https://www.instagram.com/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=071426"/></a>
+<a href="https://www.linkedin.com/in/aryah-julio-miracle-kaensige//"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=071426"/></a>
+<a href="https://www.instagram.com](https://www.instagram.com/aryahkaensige/)/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=071426"/></a>
 
 ---
 
@@ -20,11 +20,7 @@
 
 Hey! I'm **Aryah Julio Miracle Kaensige**.
 
-An Informatics student at **President University, Indonesia**.
-
-Passionate about Artificial Intelligence, software development, and technology-driven innovation.
-
-I enjoy exploring new technologies, experimenting with ideas, and developing solutions that make a real-world impact.
+An Informatics student at **President University, Indonesia**. Passionate about Artificial Intelligence, software development, and technology-driven innovation. I enjoy exploring new technologies, experimenting with ideas, and developing solutions that make a real-world impact.
 
 **Stay curious. Keep learning. Build things that matter.**
 
@@ -140,8 +136,7 @@ Technology Innovation
 | 01 | Explore Artificial Intelligence |
 | 02 | Build meaningful applications |
 | 03 | Strengthen programming skills |
-| 04 | Research innovative technologies |
-| 05 | Create real-world impact |
+| 04 | Create real-world impact |
 
 </td>
 <td width="50%" align="center" valign="middle">
@@ -149,11 +144,6 @@ Technology Innovation
 ### 🌱 MY MINDSET
 
 > Great things are built through curiosity, consistency, and the courage to keep learning.
-
-**MY PRINCIPLES**
-✦ Keep exploring
-✦ Keep experimenting
-✦ Turn ideas into solutions
 
 ### ✨ PERSONAL GOAL
 
@@ -168,8 +158,8 @@ Become a developer who creates technology that makes a difference.
 ## 🤝 LET'S CONNECT
 
 <a href="https://github.com/aracles03"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://www.instagram.com/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://[www.linkedin.com](https://www.linkedin.com/in/aryah-julio-miracle-kaensige/)/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https:/[/www.instagram.com](https://www.instagram.com/aryahkaensige/)/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 
 **⚡ STAY CURIOUS. KEEP LEARNING. BUILD THINGS THAT MATTER. ⚡**
 
