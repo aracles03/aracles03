@@ -35,9 +35,7 @@ An Informatics student at **President University, Indonesia**. Passionate about 
 | `role` | Informatics Student |
 | `location` | Indonesia |
 | `university` | President University |
-| `build_mode` | Learn by building |
 | `focus` | AI & Technology |
-| `status` | Always learning |
 
 </td>
 </tr>
