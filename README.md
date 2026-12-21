@@ -10,17 +10,17 @@
 
 <p align="center">
 <a href="https://github.com/aracles03"><img src="https://img.shields.io/badge/GITHUB-ARACLES03-00DCEB?style=for-the-badge&logo=github&logoColor=white&labelColor=071426"/></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge-LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=071426"/></a>
+<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=071426"/></a>
 <a href="https://www.instagram.com/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=071426"/></a>
 </p>
 
 ---
 
-## ⚡ ABOUT ME
-
-<table width="100%" style="width:100%;table-layout:fixed;">
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
+
+## ⚡ ABOUT ME
 
 Hey! I'm **Aryah Julio Miracle Kaensige**, an Informatics student at **President University, Indonesia**.
 
@@ -30,32 +30,19 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 
 **Stay curious. Keep learning. Build things that matter.**
 
-<p>
-<img src="https://img.shields.io/badge/Software_Development-00DCEB?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_Integration-8B5CF6?style=flat-square"/>
-</p>
-
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
-### ⌘ / profile.config
+## ⌘ PROFILE.CONFIG
 
-<table width="100%">
-<tr><td><code>role</code></td><td>Informatics Student</td></tr>
-<tr><td><code>based_at</code></td><td>Indonesia</td></tr>
-<tr><td><code>university</code></td><td>President University</td></tr>
-<tr><td><code>build_mode</code></td><td>Learn by building</td></tr>
-<tr><td><code>focus</code></td><td>AI & Technology</td></tr>
-<tr><td><code>open_to</code></td><td>Learning & Collaboration</td></tr>
-</table>
-
-### ◈ CURRENT STATUS
-
-🟢 Always learning
-
-🔵 Exploring AI
-
-🟣 Building new ideas
+| PROPERTY | VALUE |
+|:---|:---|
+| `role` | Informatics Student |
+| `location` | Indonesia |
+| `university` | President University |
+| `build_mode` | Learn by building |
+| `focus` | AI & Technology |
+| `status` | Always learning |
 
 </td>
 </tr>
@@ -65,40 +52,45 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 
 ## 💻 TECH STACK & DEVELOPMENT
 
-<table width="100%" style="width:100%;table-layout:fixed;">
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 💻 TECH STACK
+## 💻 TECH STACK
 
 **Programming Languages**
 
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/KOTLIN-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<p>
+<img src="https://skillicons.dev/icons?i=python,kotlin,java&theme=dark"/>
+</p>
 
 **Web Development**
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
+</p>
 
 **Development Tools**
 
-<img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+</p>
 
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+### 🧩 MY DEVELOPMENT STYLE
+
+- Learn through practice
+- Build projects step by step
+- Explore different technologies
+- Improve through experimentation
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 AREAS OF INTEREST
+## 🚀 AREAS OF INTEREST
 
 **Artificial Intelligence**
 
-<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-00DCEB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI-00DCEB?style=for-the-badge&logo=probot&logoColor=white"/>
 
 **Generative AI**
 
@@ -106,7 +98,7 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 
 **Technology Research**
 
-<img src="https://img.shields.io/badge/TECHNOLOGY_RESEARCH-EC4899?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TECH_RESEARCH-EC4899?style=for-the-badge"/>
 
 **Innovation**
 
@@ -115,6 +107,13 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 **Problem Solving**
 
 <img src="https://img.shields.io/badge/PROBLEM_SOLVING-F59E0B?style=for-the-badge"/>
+
+### 🔭 CURRENTLY EXPLORING
+
+- Intelligent AI applications
+- Machine Learning concepts
+- Generative AI solutions
+- Technology-driven innovation
 
 </td>
 </tr>
@@ -130,14 +129,14 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 </p>
 
 <p align="center">
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=aracles03&theme=dark&background=091426&ring=00EBDD&fire=00EBDD&currStreakLabel=00EBDD&border=123B67"/>
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=aracles03&theme=dark&background=091426&ring=00EBDD&fire=00EBDD&currStreakLabel=00EBDD&border=123B67"/>
 </p>
 
 ---
 
 ## 🎯 CURRENT MISSION
 
-<table width="100%" style="width:100%;table-layout:fixed;">
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
@@ -152,7 +151,7 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 </td>
 <td width="50%" valign="top">
 
-### 🌱 MY MINDSET
+## 🌱 MY MINDSET
 
 > Great things are built through curiosity, consistency, and the courage to keep learning.
 
@@ -161,7 +160,9 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 - Embrace challenges.
 - Turn ideas into solutions.
 
-**One step better every day.**
+### ✨ PERSONAL GOAL
+
+Become a developer who creates technology that makes a difference.
 
 </td>
 </tr>
@@ -169,10 +170,24 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 
 ---
 
+## 🤝 LET'S CONNECT
+
+<p align="center">
+<a href="https://github.com/aracles03">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+</p>
+
 <p align="center">
 <b>⚡ STAY CURIOUS. KEEP LEARNING. BUILD THINGS THAT MATTER. ⚡</b>
 </p>
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00DCEB,50:123B67,100:071426&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00DCEB,50:123B67,100:071426&height=120&section=footer"/>
 </p>
