@@ -1,69 +1,55 @@
-# ⚡ ARYAH JULIO MIRACLE KAENSIGE
+# ⚡ ARYAH'S DIGITAL SPACE
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B67,100:00DCEB&height=180&section=header&text=ARYAH%20KAENSIGE&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=INFORMATICS%20%7C%20AI%20%7C%20TECHNOLOGY&descSize=15&descAlignY=62&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:071426,50:123B67,100:00DCEB\&height=180\&section=header\&text=ARYAH%20KAENSIGE\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=40\&desc=INFORMATICS%20%7C%20AI%20%7C%20TECHNOLOGY\&descSize=15\&descAlignY=62\&animation=fadeIn)" width="100%"/>
-\</p>
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B67,100:00DCEB&height=190&section=header&text=ARYAH%20KAENSIGE&fontSize=45&fontColor=FFFFFF&fontAlignY=40&desc=INFORMATICS%20%7C%20AI%20%7C%20INNOVATION&descSize=16&descAlignY=65)
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1000&color=00EBDD&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+space!;Informatics+Student+%40+President+University;Exploring+Artificial+Intelligence;Building+ideas+into+real+solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&pause=1000\&color=00EBDD\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+digital+space!;Informatics+Student+%40+President+University;Exploring+Artificial+Intelligence;Building+ideas+into+real+solutions)." />
-\</p>
+### 👋 Hello, World! I'm Aryah.
 
----
+**Informatics Student @ President University | AI Enthusiast | Tech Explorer**
 
-### ◈ CONNECT WITH ME
+Exploring the intersection of technology and creativity to build solutions that matter.
 
-\<p>
-&#x20; \<a href="[https://github.com/aracles03](https://github.com/aracles03)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-aracles03-00DCEB?style=for-the-badge&logo=github&logoColor=white&labelColor=071426](https://img.shields.io/badge/GitHub-aracles03-00DCEB?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=071426)"/>
-&#x20; \</a>
-\</p>
-
-### ◈ ABOUT ME
-
-I'm **Aryah Julio Miracle Kaensige**, an Informatics student at President University.
-
-Passionate about:
-
-- Artificial Intelligence & Generative AI
-- Software Development
-- Technology Research & Innovation
-- Problem Solving
-
-**My philosophy:** Stay curious, keep learning, and build things that matter.
+| 🌐 CONNECT | 💡 ABOUT ME |
+|:---|:---|
+| GitHub: [@aracles03](https://github.com/aracles03) | 🎓 Informatics Student |
+| 📍 Indonesia | 🤖 AI & Generative AI |
+| 🚀 Always learning | 💻 Software Development |
+| 🤝 Open to collaboration | 🔬 Technology Research |
 
 ---
 
-### ◈ TECH STACK
+## 🧬 MY TECH UNIVERSE
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,kotlin,java,html,css,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,kotlin,java,html,css,git,github,vscode\&theme=dark)"/>
-\</p>
-
----
-
-### ◈ GITHUB STATISTICS
-
-\<p align="center">
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=aracles03&show_icons=true&theme=transparent&hide_border=true&title_color=00EBDD&icon_color=00EBDD&text_color=B8C7DC](https://github-readme-stats.vercel.app/api?username=aracles03\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00EBDD\&icon_color=00EBDD\&text_color=B8C7DC)"/>
-\<img width="48%" src="[https://github-readme-streak-stats.herokuapp.com/?user=aracles03&theme=transparent&hide_border=true&ring=00EBDD&fire=00EBDD&currStreakLabel=00EBDD](https://github-readme-streak-stats.herokuapp.com/?user=aracles03\&theme=transparent\&hide_border=true\&ring=00EBDD\&fire=00EBDD\&currStreakLabel=00EBDD)"/>
-\</p>
-
-### ◈ MOST USED LANGUAGES
-
-\<p align="center">
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aracles03&layout=compact&theme=transparent&hide_border=true&title_color=00EBDD&text_color=B8C7DC](https://github-readme-stats.vercel.app/api/top-langs/?username=aracles03\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00EBDD\&text_color=B8C7DC)"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-00DCEB?style=for-the-badge&logo=python&logoColor=071426)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-### ◈ CURRENT MISSION
+## 📊 GITHUB OVERVIEW
 
-```text
-[01]  Explore Artificial Intelligence
-[02]  Build meaningful applications
-[03]  Improve programming skills
-[04]  Contribute to technology innovation
-[05]  Never stop learning
-```
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aracles03&show_icons=true&bg_color=091426&title_color=00EBDD&icon_color=00EBDD&text_color=FFFFFF&border_color=123B67)
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00DCEB,50:123B67,100:071426&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00DCEB,50:123B67,100:071426\&height=100\&section=footer)"/>   \<b>THANKS FOR VISITING MY PROFILE!\</b>   \<br/>   \<i>Turning curiosity into innovation. 🚀\</i> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aracles03&layout=compact&bg_color=091426&title_color=00EBDD&text_color=FFFFFF&border_color=123B67)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=aracles03&theme=dark&background=091426&ring=00EBDD&fire=00EBDD&currStreakLabel=00EBDD&sideLabels=FFFFFF&border=123B67)
+
+---
+
+## 🚀 CURRENT MISSION
+
+| NUMBER | MISSION |
+|:---:|:---|
+| 01 | Explore Artificial Intelligence |
+| 02 | Build meaningful applications |
+| 03 | Strengthen programming skills |
+| 04 | Research innovative technologies |
+| 05 | Create real-world impact |
+
+---
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00DCEB,50:123B67,100:071426&height=120&section=footer)
+
+**✨ Stay curious. Keep building. Keep innovating.**
