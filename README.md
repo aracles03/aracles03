@@ -50,11 +50,6 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 | `focus` | AI & Technology |
 | `open_to` | Learning & Collaboration |
 
-### ◈ CURRENT STATUS
-🟢 Always learning
-🔵 Exploring AI
-🟣 Building new ideas
-
 </td>
 </tr>
 </table>
@@ -65,56 +60,48 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 <tr>
 <td width="50%" valign="top">
 
-## 💻 TECH STACK
+## 💻 TECH STACK & DEVELOPMENT
 
-**Programming Languages**
+| 💻 **TECH STACK** | 🚀 **AREAS OF INTEREST** |
+|:---|:---|
+| **Programming Languages** | **Artificial Intelligence** |
+| ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![AI](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-00DCEB?style=for-the-badge) |
+| ![Kotlin](https://img.shields.io/badge/KOTLIN-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) | **Generative AI** |
+| ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) | ![GenAI](https://img.shields.io/badge/GENERATIVE_AI-8B5CF6?style=for-the-badge) |
+| **Web Development** | **Technology Research** |
+| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) | ![Research](https://img.shields.io/badge/TECHNOLOGY_RESEARCH-EC4899?style=for-the-badge) |
+| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) | **Innovation** |
+| **Development Tools** | ![Innovation](https://img.shields.io/badge/INNOVATION-14B8A6?style=for-the-badge) |
+| ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white) | **Problem Solving** |
+| ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white) | ![Problem Solving](https://img.shields.io/badge/PROBLEM_SOLVING-F59E0B?style=for-the-badge) |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+---
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+## 📊 GITHUB STATISTICS
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aracles03&show_icons=true&theme=transparent&hide_border=true&title_color=00DCEB&icon_color=00DCEB&text_color=C9D1D9)
 
-**Web Development**
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aracles03&layout=compact&theme=transparent&hide_border=true&title_color=00DCEB&text_color=C9D1D9)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+---
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## 🎯 CURRENT MISSION
 
-**Tools**
+| NO. | MISSION |
+|:---:|:---|
+| 01 | Explore Artificial Intelligence |
+| 02 | Build meaningful applications |
+| 03 | Strengthen programming skills |
+| 04 | Research innovative technologies |
+| 05 | Create real-world impact |
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+---
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p align="center">
 
-</td>
-<td width="50%" valign="top">
+**⚡ STAY CURIOUS. KEEP LEARNING. BUILD THINGS THAT MATTER. ⚡**
 
-## 🚀 AREAS OF INTEREST
-
-**Artificial Intelligence**
-
-![AI](https://img.shields.io/badge/Artificial_Intelligence-00DCEB?style=for-the-badge)
-
-**Generative AI**
-
-![GenAI](https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge)
-
-**Technology Research**
-
-![Research](https://img.shields.io/badge/Technology_Research-EC4899?style=for-the-badge)
-
-**Innovation**
-
-![Innovation](https://img.shields.io/badge/Innovation-14B8A6?style=for-the-badge)
-
-**Problem Solving**
-
-![Problem Solving](https://img.shields.io/badge/Problem_Solving-F59E0B?style=for-the-badge)
-
-</td>
-</tr>
-</table>
+</p>
 
 ---
 
