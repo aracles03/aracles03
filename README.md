@@ -1,7 +1,5 @@
 <div align="center">
 
-# ⚡ ARYAH'S DIGITAL SPACE
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B67,100:00DCEB&height=190&section=header&text=ARYAH%20KAENSIGE&fontSize=45&fontColor=FFFFFF&fontAlignY=40&desc=INFORMATICS%20%7C%20AI%20%7C%20INNOVATION&descSize=16&descAlignY=65" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=1000&color=00EBDD&center=true&vCenter=true&repeat=true&width=600&height=40&lines=Hi%2C+I+am+Aryah+not+Arya"/>
@@ -145,7 +143,7 @@ Technology Innovation
 
 ### ✨ PERSONAL GOAL
 
-Become a developer who creates technology that makes a difference.
+> Become a developer who creates technology that makes a difference.
 
 </td>
 </tr>
