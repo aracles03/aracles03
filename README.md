@@ -51,11 +51,8 @@ I enjoy exploring new technologies, experimenting with ideas, and developing sol
 | `open_to` | Learning & Collaboration |
 
 ### ◈ CURRENT STATUS
-
 🟢 Always learning
-
 🔵 Exploring AI
-
 🟣 Building new ideas
 
 </td>
