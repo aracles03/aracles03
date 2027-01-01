@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center"> i
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B67,100:00DCEB&height=190&section=header&text=ARYAH%20KAENSIGE&fontSize=45&fontColor=FFFFFF&fontAlignY=40&desc=INFORMATICS%20%7C%20AI%20%7C%20INNOVATION&descSize=16&descAlignY=65" width="100%"/>
 
