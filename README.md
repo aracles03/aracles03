@@ -40,7 +40,7 @@ An Informatics student at **President University, Indonesia**. Passionate about 
 
 ---
 
-## 💻 TECH STACK & DEVELOPMENT
+## 💻 TECH STACK & DEVELOPMENT!
 
 <table width="100%">
 <tr>
